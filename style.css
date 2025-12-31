@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #0f0f0f;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 360px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #2ecc71;
+}
+
+h1 {
+  font-size: 1.4rem;
+}
+
+.bio {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.link-btn {
+  width: 100%;
+  padding: 14px;
+  text-align: center;
+  border-radius: 999px;
+  background: #1e1e1e;
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.link-btn:hover {
+  background: #2ecc71;
+  color: #000;
+}
+
+.icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+
+.icon-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #1e1e1e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: all 0.2s ease;
+}
+
+.icon-btn img {
+  width: 60%;
+  height: 60%;
+  object-fit: contain;
+}
+
+.icon-btn:hover {
+  background: #2ecc71;
+  color: #000;
+}
