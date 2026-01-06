@@ -29,7 +29,7 @@ body {
     height: 120px;
     border-radius: 50%;
     object-fit: cover;
-    border: 3px solid #2ecc71;
+    border: 3px solid #940acf;
 }
 
 h1 {
@@ -54,7 +54,7 @@ h1 {
 }
 
 .link-btn:hover {
-  background: #2ecc71;
+  background: #940acf;
   color: #000;
 }
 
@@ -85,6 +85,6 @@ h1 {
 }
 
 .icon-btn:hover {
-  background: #2ecc71;
+  background: #940acf;
   color: #000;
 }
